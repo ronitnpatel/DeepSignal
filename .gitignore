@@ -1,0 +1,12 @@
+node_modules/
+.next/
+.pnpm-store/
+coverage/
+*.tsbuildinfo
+.env*
+!.env.example
+out/
+.data/
+
+__pycache__/
+*.py[cod]

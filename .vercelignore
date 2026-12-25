@@ -1,0 +1,9 @@
+.env*
+!.env.example
+.data/
+.next/
+.pnpm-store/
+node_modules/
+.git/
+**/__pycache__/
+*.tsbuildinfo

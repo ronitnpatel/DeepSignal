@@ -1,0 +1,10 @@
+alter table markets enable row level security;
+alter table market_outcomes enable row level security;
+alter table market_snapshots enable row level security;
+alter table market_activity enable row level security;
+alter table anomaly_events enable row level security;
+alter table research_reports enable row level security;
+alter table agent_executions enable row level security;
+alter table forecasts enable row level security;
+alter table evaluation_results enable row level security;
+alter table schema_migrations enable row level security;

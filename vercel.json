@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "api/crossmarket.py": {
+      "maxDuration": 60,
+      "excludeFiles": "{src/**,scripts/**,supabase/**,**/test_*.py,.next/**,.data/**,node_modules/**}"
+    }
+  }
+}

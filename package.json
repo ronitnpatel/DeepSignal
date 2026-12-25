@@ -1,0 +1,47 @@
+{
+  "name": "deepsignal",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.25.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env.local scripts/dev.mjs dev",
+    "build": "next build",
+    "start": "node --env-file-if-exists=.env.local scripts/dev.mjs start",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "ingest": "node --experimental-strip-types --env-file-if-exists=.env.local scripts/ingest.ts",
+    "research": "node --experimental-strip-types --env-file-if-exists=.env.local scripts/research.ts",
+    "ingest:hosted": "node --experimental-strip-types --env-file-if-exists=.env.local scripts/hosted-ingestion.ts",
+    "schedule": "node --experimental-strip-types --env-file-if-exists=.env.local scripts/schedule.ts",
+    "db:migrate": "node --experimental-strip-types --env-file-if-exists=.env.local scripts/database.ts migrate",
+    "db:check": "node --experimental-strip-types --env-file-if-exists=.env.local scripts/database.ts check",
+    "db:prune-snapshots": "node --experimental-strip-types --env-file-if-exists=.env.local scripts/database.ts prune-snapshots",
+    "backtest:premier-league": "node --experimental-strip-types scripts/backtest-premier-league.ts",
+    "backtest:premier-league:odds": "node --experimental-strip-types scripts/backtest-premier-league-odds.ts",
+    "resolve-forecasts": "node --experimental-strip-types --env-file-if-exists=.env.local scripts/resolve-forecasts.ts"
+  },
+  "dependencies": {
+    "@langchain/core": "^1.5.6",
+    "@langchain/langgraph": "^1.8.1",
+    "cheerio": "^1.2.0",
+    "lucide-react": "^1.94.0",
+    "next": "^16.5.3",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "unpdf": "3.1.0"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.3",
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}
